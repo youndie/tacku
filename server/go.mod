@@ -3,11 +3,11 @@ module github.com/youndie/tacku/server
 go 1.26.0
 
 require (
-	github.com/golang-jwt/jwt/v5 v5.3.1
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/golang-jwt/jwt/v5 v5.4.0
+	github.com/modelcontextprotocol/go-sdk v1.9.1
 	github.com/santhosh-tekuri/jsonschema/v6 v6.0.3
-	golang.org/x/crypto v0.59.0
-	modernc.org/sqlite v1.63.0
+	golang.org/x/crypto v0.60.0
+	modernc.org/sqlite v1.64.0
 )
 
 require (
