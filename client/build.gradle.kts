@@ -9,7 +9,7 @@ plugins {
     id("org.jetbrains.compose") version "1.12.2" apply false
     id("org.jetbrains.kotlin.plugin.compose") version "2.5.0" apply false
     id("com.google.devtools.ksp") version "2.3.14" apply false
-    id("io.github.youndie.viddik") version "0.8.0" apply false
+    id("io.github.youndie.viddik") version "0.9.0" apply false
 }
 
 // The formatter is a gate, not a convenience: the Go half has gofmt in `make check`, and a rule
